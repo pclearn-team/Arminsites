@@ -1,0 +1,81 @@
+/* ظرف کلی کامپوننت */
+#d {
+  max-width: 400px;       /* عرض محدود */
+  margin: 40px auto;      /* وسط صفحه افقی + فاصله بالا */
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;     /* وسط چین متن‌ها */
+  font-family: Tahoma, sans-serif;
+  background: #f9f9f9;
+}
+
+/* ورودی‌ها */
+#d input[type="text"],
+#d input[type="time"] {
+  width: 90%;             /* تقریبا تمام عرض باکس */
+  max-width: 300px;
+  padding: 6px 8px;
+  margin: 8px 0;
+  font-size: 14px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* دکمه‌ها */
+#d button {
+  padding: 8px 15px;
+  margin: 8px 5px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #2e86de;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+#d button:hover {
+  background-color: #1b4f72;
+}
+
+/* لیست آیتم‌ها */
+#li {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: center;
+}
+
+#li li {
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #ddd;
+  display: flex;
+  justify-content: center; /* وسط چین آیتم‌ها */
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+}
+
+/* دکمه‌های داخل لیست */
+#li li button {
+  padding: 4px 8px;
+  font-size: 12px;
+  background-color: #e74c3c;
+  border-radius: 4px;
+}
+
+#li li button:hover {
+  background-color: #c0392b;
+}
+hr{
+    height: 50px;
+    background-color: chartreuse;
+}
+body{
+    background-color: aquamarine;
+}
